@@ -29,8 +29,8 @@ Siga os passos abaixo para ter a landing page rodando em sua máquina:
 
     ```bash
     # Se você tiver um repositório Git
-    git clone <URL_DO_SEU_REPOSITORIO>
-    cd <nome-do-seu-projeto>
+    git clone <https://github.com/GustaGerlach/Clinica-VetCare>
+    cd <Clinica VetCare>
     ```
 
     Ou, se você copiou o código diretamente:
